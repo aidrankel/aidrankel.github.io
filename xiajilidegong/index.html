@@ -1,0 +1,1164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夏季里的公交车_城市公交夏季出行指南_乘凉避暑通勤贴士</title>
+<meta name="description" content="夏季里的公交车专题，介绍夏季公交出行指南、高温乘车注意事项、公交线路避暑贴士与早晚班次信息，帮助乘客清凉、安全、舒适地度过整个夏天。">
+<meta name="keywords" content="夏季里的公交车,夏季公交出行,高温乘车,公交避暑,城市公交">
+<meta name="author" content="夏季里的公交车">
+<link rel="canonical" href="https://www.xiajiligongjiaoche.example/">
+<meta property="og:title" content="夏季里的公交车_城市公交夏季出行指南">
+<meta property="og:description" content="夏季里的公交车专题，介绍夏季公交出行指南、高温乘车注意事项、公交线路避暑贴士与早晚班次信息。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f7b8a;
+  --brand-dark:#0a5a66;
+  --brand-light:#e3f4f6;
+  --accent:#f2a541;
+  --accent-dark:#c97f1f;
+  --ink:#1c2b33;
+  --ink-2:#42545d;
+  --ink-3:#6b7d85;
+  --line:#d7e3e6;
+  --bg:#f6fbfc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,123,138,.10);
+  --shadow-lg:0 14px 40px rgba(15,123,138,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.65rem;letter-spacing:.5px}
+h3{font-size:1.18rem}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand-dark);
+  letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#28a1b0);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 4px 12px rgba(15,123,138,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .75rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .85rem;font-size:1rem;cursor:pointer;font-weight:700;
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand);color:#fff}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 12% -10%, rgba(40,161,176,.22), transparent 60%),
+    radial-gradient(900px 380px at 92% 0%, rgba(242,165,65,.20), transparent 62%),
+    linear-gradient(160deg,#0a5a66 0%,#0f7b8a 42%,#1f97a6 100%);
+  color:#fff;
+  padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to bottom,transparent,var(--bg));
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;font-size:.83rem;
+  letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);
+  margin-bottom:.5em;text-shadow:0 4px 18px rgba(0,0,0,.18);
+}
+.hero h1 span{color:#ffd79a}
+.hero-lead{font-size:1.06rem;color:#e7f7fa;max-width:36em;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.97rem;cursor:pointer;border:2px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#2a2109;box-shadow:0 8px 20px rgba(242,165,65,.38)}
+.btn-primary:hover{background:#ffb54d;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd79a}
+.hero-stats span{font-size:.85rem;color:#d3eef2}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+  box-shadow:0 18px 50px rgba(3,48,55,.35);
+}
+.hero-card h2{font-size:1.05rem;margin-bottom:.9rem;color:#ffe0b2}
+.hero-card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card ul{list-style:none;padding:0;margin:0;font-size:.92rem;color:#e4f6f8}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li b{color:#ffd79a;white-space:nowrap}
+
+/* ===== 通用区块 ===== */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--brand);font-weight:800;
+  font-size:.8rem;letter-spacing:2px;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-3);margin:0}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b6dfe5}
+
+/* ===== 出行要点 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.tip-card{padding:1.4rem}
+.tip-card .ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.3rem;margin-bottom:.8rem;
+}
+.tip-card h3{color:var(--brand-dark)}
+.tip-card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ===== 线路面板（筛选） ===== */
+.panel-tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.5rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,123,138,.15);outline:none}
+.search-box::before{
+  content:"🔍";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  font-size:.9rem;opacity:.65;pointer-events:none;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.route-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.route-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.route-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.route-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.route-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.15rem .6rem;border-radius:6px;margin-bottom:.6rem;align-self:flex-start;
+}
+.route-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.route-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .75rem;font-size:.82rem;cursor:pointer;font-weight:700;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent-dark);color:var(--accent-dark)}
+.like-btn.liked{background:#fff5e6;border-color:var(--accent);color:var(--accent-dark)}
+.empty{display:none;text-align:center;padding:2.4rem;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* ===== 乘车场景（图文） ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split.reverse .split-text{order:2}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0}
+.feature-list li{
+  padding:.6rem 0 .6rem 2rem;position:relative;color:var(--ink-2);font-size:.95rem;
+  border-bottom:1px solid var(--line);
+}
+.feature-list li:last-child{border-bottom:0}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:.6rem;
+  width:1.35rem;height:1.35rem;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);font-size:.78rem;display:grid;place-items:center;font-weight:800;line-height:1;
+}
+
+/* ===== 时刻 & 提示 表格 ===== */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.88rem;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f3fbfc}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 3rem 1.05rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  position:relative;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);transition:transform .2s;font-weight:600;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-item.open .faq-q{background:var(--brand-light);color:var(--brand-dark)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:1rem 0;font-size:.94rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:32rem}
+
+/* ===== 评论 / 互动 ===== */
+.community{background:linear-gradient(180deg,#eef9fa,#f6fbfc);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.comment-card{padding:1.3rem;margin-bottom:1rem}
+.comment-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.6rem}
+.avatar{
+  width:2.6rem;height:2.6rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;flex:0 0 auto;
+}
+.comment-head .who b{display:block;font-size:.95rem}
+.comment-head .who span{font-size:.8rem;color:var(--ink-3)}
+.comment-body{font-size:.94rem;color:var(--ink-2);margin:0 0 .8rem}
+.comment-tools{display:flex;flex-wrap:wrap;gap:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn .num{font-variant-numeric:tabular-nums}
+.more-comments{margin-top:.3rem}
+.comment-extra{display:none;margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.comment-extra.show{display:block}
+
+/* ===== 订阅 ===== */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.subscribe h2{color:#fff;margin-bottom:.4em}
+.subscribe p{color:#d9f2f5;margin:0;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 190px;padding:.78rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:#cbe9ed}
+.sub-form input:focus{outline:none;border-color:#ffd79a;background:rgba(255,255,255,.22)}
+.sub-form button{
+  padding:.78rem 1.5rem;border-radius:10px;border:0;background:var(--accent);
+  color:#2a2109;font-weight:800;cursor:pointer;font-size:.95rem;font-family:inherit;
+  transition:.2s;
+}
+.sub-form button:hover{background:#ffb54d}
+.sub-msg{font-size:.86rem;color:#ffe0b2;margin-top:.7rem;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0b3b43;color:#bfe0e5;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:#bfe0e5}
+.site-footer a:hover{color:#ffd79a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb9c0;font-size:.84rem}
+
+/* ===== 回到顶部 & Toast ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:0 8px 22px rgba(15,123,138,.42);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c44;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .grid-3,.route-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+  h2{font-size:1.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem .6rem .8rem;box-shadow:0 12px 26px rgba(15,123,138,.14);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem}
+  section{padding:2.4rem 0}
+  .grid-3,.route-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-text{order:0}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{gap:1.2rem}
+  .subscribe{padding:1.7rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .logo{font-size:1.08rem}
+}
+@media (max-width:420px){
+  .logo-mark{width:1.9rem;height:1.9rem;font-size:.9rem}
+  .hero h1{font-size:1.65rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="夏季里的公交车官网首页">
+      <span class="logo-mark" aria-hidden="true">🚌</span>
+      夏季里的公交车
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#tips">乘车要点</a></li>
+      <li><a href="#routes">清凉线路</a></li>
+      <li><a href="#scene">出行场景</a></li>
+      <li><a href="#timetable">班次时刻</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#community">乘客声音</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="hero-badge">夏季公交出行专题 · 2026</span>
+        <h1 id="heroTitle">夏季里的公交车，<span>是城市最凉快的一段路</span></h1>
+        <p class="hero-lead">
+          烈日当头的午后，人们把夏季里的公交车当作一间会移动的清凉客厅。
+          从清晨六点半首班车驶出车场，到夜里十一点末班车按响最后一站长铃，这份专题整理了高温天气的乘车要点、
+          清凉线路推荐、早晚班次与避暑换乘建议，帮助每一位乘客更从容地度过这个夏天。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看清凉线路</a>
+          <a class="btn btn-ghost" href="#tips">高温乘车要点</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28</strong><span>条覆盖城区线路</span></div>
+          <div><strong>06:30</strong><span>夏季首班发车</span></div>
+          <div><strong>23:10</strong><span>末班回场时间</span></div>
+          <div><strong>26℃</strong><span>车厢恒温目标</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日乘车速览">
+        <h2>今日夏季里的公交车速览</h2>
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=70" alt="夏季正午阳光下的城市公交车驶过绿树成荫的街道" width="900" height="563" loading="lazy">
+        <ul>
+          <li><span>车厢温度</span><b>26℃ 恒温</b></li>
+          <li><span>客流高峰</span><b>07:30–09:00</b></li>
+          <li><span>候车遮阳棚</span><b>已开放 156 处</b></li>
+          <li><span>清凉饮品站</span><b>沿线 42 个</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 乘车要点 -->
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">HIGH TEMPERATURE GUIDE</span>
+        <h2 id="tipsTitle">高温天气乘坐夏季里的公交车，六件值得记住的小事</h2>
+        <p>夏季里的公交车车厢温度稳定，但站台、上下车瞬间与随身物品同样需要照顾。以下要点来自一线司机与常乘客的经验整理，适合通勤族、学生与陪同出行的家庭。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card tip-card">
+          <div class="ico" aria-hidden="true">🧊</div>
+          <h3>候车选阴凉处</h3>
+          <p>夏季里的公交车进站前，站台地表温度往往高于气温。请尽量站在遮阳棚阴影内，佩戴浅色遮阳帽，把候车时间压缩到最短。</p>
+        </article>
+        <article class="card tip-card">
+          <div class="ico" aria-hidden="true">💧</div>
+          <h3>随身补水别贪凉</h3>
+          <p>上车前补一小口水即可。夏季里的公交车空调较强，冰镇饮料容易刺激肠胃，建议选择常温水或淡盐水，避免乘车途中不适。</p>
+        </article>
+        <article class="card tip-card">
+          <div class="ico" aria-hidden="true">🌬️</div>
+          <h3>出风口别对头吹</h3>
+          <p>车厢顶部的出风口可自行调节方向。夏季里的公交车上，长时间直吹容易引起头疼，建议把风叶稍微上抬或偏移，让气流散开。</p>
+        </article>
+        <article class="card tip-card">
+          <div class="ico" aria-hidden="true">🎒</div>
+          <h3>背包前背更安全</h3>
+          <p>夏季衣着轻薄，随身包建议前背或斜挎。夏季里的公交车在上下班时段较为拥挤，前背能减少挤压，也方便照看贵重物品。</p>
+        </article>
+        <article class="card tip-card">
+          <div class="ico" aria-hidden="true">🧴</div>
+          <h3>防晒用品妥善收纳</h3>
+          <p>喷雾类防晒用品在密闭车厢内不宜使用。请提前在站台完成喷涂，上车后收入包内，避免影响同车乘客的呼吸舒适度。</p>
+        </article>
+        <article class="card tip-card">
+          <div class="ico" aria-hidden="true">🚏</div>
+          <h3>提前一站备好下车</h3>
+          <p>夏季里的公交车靠站时间略有延长。建议提前一站起身整理物品，按下车铃，减少车门开启时的犹豫，也降低站台等待的闷热感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 清凉线路 -->
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">COOL ROUTES</span>
+        <h2 id="routesTitle">夏季里的公交车清凉线路推荐</h2>
+        <p>沿江、穿林、邻水的线路在夏季里的公交车时刻表中更受欢迎。可按线路类型筛选，或直接输入站名、片区名称检索。</p>
+      </div>
+
+      <div class="panel-tools">
+        <label class="search-box">
+          <span class="sr-only">搜索夏季里的公交车的线路</span>
+          <input type="search" id="routeSearch" placeholder="输入线路名或片区，如 滨江 / 大学城" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="线路类型筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="water" type="button">临水线</button>
+          <button class="chip" data-filter="park" type="button">林荫线</button>
+          <button class="chip" data-filter="commute" type="button">通勤线</button>
+          <button class="chip" data-filter="night" type="button">夜班线</button>
+        </div>
+      </div>
+
+      <div class="route-grid" id="routeGrid">
+
+        <article class="card route-card" data-cat="water" data-keyword="滨江 江景 环线 临水">
+          <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=700&q=70" alt="夏季里的公交车沿滨江大道行驶，窗外是开阔江面与绿树" width="700" height="394" loading="lazy">
+          <div class="route-body">
+            <span class="route-tag">临水线 · 12路</span>
+            <h3>滨江观景环线</h3>
+            <p>沿江岸绿化带铺设，夏季里的公交车全程 18 站，傍晚班次可看到江面落日。车厢宽敞，靠窗座位充足。</p>
+            <div class="route-meta">
+              <span>首班 06:40 · 末班 22:30</span>
+              <button class="like-btn" type="button" aria-label="为滨江观景环线点赞" data-count="86">👍 <span class="num">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-cat="park" data-keyword="林荫 公园 梧桐 老城">
+          <img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=700&q=70" alt="夏季里的公交车穿行在梧桐覆盖的老城街道，树影落满车窗" width="700" height="394" loading="lazy">
+          <div class="route-body">
+            <span class="route-tag">林荫线 · 27路</span>
+            <h3>老城梧桐线</h3>
+            <p>途经三条百年老街与两座城市公园，夏季里的公交车沿线树荫连续，站距短，适合短途慢行与探访街角小店。</p>
+            <div class="route-meta">
+              <span>首班 06:30 · 末班 21:00</span>
+              <button class="like-btn" type="button" aria-label="为老城梧桐线点赞" data-count="64">👍 <span class="num">64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-cat="commute" data-keyword="通勤 地铁 换乘 高新">
+          <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=700&q=70" alt="夏季里的公交车停靠在换乘站，乘客有序排队上车" width="700" height="394" loading="lazy">
+          <div class="route-body">
+            <span class="route-tag">通勤线 · 93路</span>
+            <h3>高新换乘快线</h3>
+            <p>串联三个地铁站与四大写字楼群，夏季里的公交车在早高峰加密至 4 分钟一班，班次密度在通勤线中位居前列。</p>
+            <div class="route-meta">
+              <span>首班 06:50 · 末班 22:00</span>
+              <button class="like-btn" type="button" aria-label="为高新换乘快线点赞" data-count="112">👍 <span class="num">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-cat="night" data-keyword="夜班 晚风 夜市 大学城">
+          <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=700&q=70" alt="夜间亮灯的夏季里的公交车行驶在灯光柔和的城市道路上" width="700" height="394" loading="lazy">
+          <div class="route-body">
+            <span class="route-tag">夜班线 · 夜3路</span>
+            <h3>晚风夜班车</h3>
+            <p>连接夜市、滨江步道与大学城，夏季里的公交车夜班车厢温度保持在 27℃ 上下，车窗可局部开启，晚风自然进入。</p>
+            <div class="route-meta">
+              <span>首班 20:30 · 末班 23:10</span>
+              <button class="like-btn" type="button" aria-label="为晚风夜班车点赞" data-count="77">👍 <span class="num">77</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-cat="water" data-keyword="湿地 湖泊 环湖 清凉">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=70" alt="夏季里的公交车驶过湿地公园旁的木栈道与水面" width="700" height="394" loading="lazy">
+          <div class="route-body">
+            <span class="route-tag">临水线 · 51路</span>
+            <h3>湿地环湖线</h3>
+            <p>绕行城中湿地公园一周，夏季里的公交车沿线气温比市中心低 2 至 3℃。适合周末亲子出行，沿途有四处公园入口。</p>
+            <div class="route-meta">
+              <span>首班 07:10 · 末班 19:40</span>
+              <button class="like-btn" type="button" aria-label="为湿地环湖线点赞" data-count="53">👍 <span class="num">53</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-cat="park" data-keyword="高校 大学城 校园 绿道">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="夏季里的公交车经过大学城林荫大道，停靠在校园门口站台" width="700" height="394" loading="lazy">
+          <div class="route-body">
+            <span class="route-tag">林荫线 · 68路</span>
+            <h3>大学城绿道线</h3>
+            <p>连接六所高校与城市绿道入口，夏季里的公交车在暑期实行学生优惠时段票价，车厢内设有直饮水与手机充电口。</p>
+            <div class="route-meta">
+              <span>首班 06:45 · 末班 21:20</span>
+              <button class="like-btn" type="button" aria-label="为大学城绿道线点赞" data-count="95">👍 <span class="num">95</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="routeEmpty">没有找到匹配的线路，换一个关键词试试，例如“滨江”“夜班”或“通勤”。</p>
+    </div>
+  </section>
+
+  <!-- 出行场景 -->
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SUMMER SCENES</span>
+        <h2 id="sceneTitle">一天里的四个时刻，夏季里的公交车都在路上</h2>
+        <p>从清晨的凉意到夜间的晚风，夏季里的公交车承担着不同的角色。不同的时段，车内的光线、客流与空气都不一样。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.6rem">
+        <div class="split-text">
+          <h3>清晨：六点半的第一缕凉风</h3>
+          <p>
+            城市还没完全苏醒，夏季里的公交车已经驶出车场。清晨的车厢经过夜间通风，温度比午间低上好几度，
+            车窗上偶尔还留着薄薄的水汽。这个时段乘客以通勤者、早市摊主和学生为主，车厢安静，报站声清晰。
+          </p>
+          <p>
+            夏季里的公交车在清晨的行驶节奏相对柔和，司机更愿意在路口多等半秒。对乘客而言，这是全天最舒适的乘车时段，
+            也是避开高温最有效的办法之一。
+          </p>
+          <ul class="feature-list">
+            <li>建议提前十分钟出门，赶上 07:00 前的班次</li>
+            <li>清晨冷气刚开启，可先选择车厢中段座位</li>
+            <li>早市与公园方向的班次乘客较多，注意有序上下</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="清晨时分夏季里的公交车在晨光中缓缓驶入站台" width="800" height="600" loading="lazy">
+      </div>
+
+      <div class="split reverse">
+        <img src="https://images.unsplash.com/photo-1508050919630-b135583b29ab?auto=format&fit=crop&w=800&q=70" alt="午后阳光强烈时夏季里的公交车车厢内乘客在凉爽空间中休息" width="800" height="600" loading="lazy">
+        <div class="split-text">
+          <h3>午后：车厢是一间移动的清凉客厅</h3>
+          <p>
+            正午的日头把柏油路面晒得发亮，路边温度计常常越过高位。夏季里的公交车在出入口处设有喷雾降温装置，
+            开门瞬间便有一阵细雾，让乘客在上下车的几秒里少受一点热浪。车厢内空调持续运转，顶部出风口均匀送风。
+          </p>
+          <p>
+            午间乘客以老人、就医出行者和送货人员居多。夏季里的公交车在这一时段会适当延长每站停靠时间，
+            为携带物品较多的乘客提供便利。车厢后部常备有遮阳帘，靠窗位置的光照被柔化，适合小憩片刻。
+          </p>
+          <ul class="feature-list">
+            <li>正午出行建议携带折叠伞，候车时遮阳</li>
+            <li>车厢中部温度最均匀，老人可优先选择</li>
+            <li>随身药品需避光存放，勿长时间置于车窗下</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 班次时刻 -->
+  <section id="timetable" aria-labelledby="timetableTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TIMETABLE</span>
+        <h2 id="timetableTitle">夏季里的公交车时段调整一览</h2>
+        <p>夏季高温期间，夏季里的公交车对首末班时间与高峰密度进行了季节性调整，绿色线路已全部启用恒温车厢。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">夏季里的公交车不同线路类型的运营时间段</caption>
+          <thead>
+            <tr>
+              <th scope="col">线路类型</th>
+              <th scope="col">首班发车</th>
+              <th scope="col">末班发车</th>
+              <th scope="col">高峰间隔</th>
+              <th scope="col">车厢温度</th>
+              <th scope="col">特色服务</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>临水观景线</td>
+              <td>06:40</td>
+              <td>22:30</td>
+              <td>8 分钟</td>
+              <td>26℃</td>
+              <td>靠窗遮阳帘、喷雾降温</td>
+            </tr>
+            <tr>
+              <td>林荫慢行线</td>
+              <td>06:30</td>
+              <td>21:20</td>
+              <td>10 分钟</td>
+              <td>26℃</td>
+              <td>站点绿荫候车棚</td>
+            </tr>
+            <tr>
+              <td>通勤快线</td>
+              <td>06:50</td>
+              <td>22:00</td>
+              <td>4 分钟</td>
+              <td>26℃</td>
+              <td>直饮水、手机充电口</td>
+            </tr>
+            <tr>
+              <td>夜班晚风线</td>
+              <td>20:30</td>
+              <td>23:10</td>
+              <td>15 分钟</td>
+              <td>27℃</td>
+              <td>局部可开启车窗</td>
+            </tr>
+            <tr>
+              <td>高校绿道线</td>
+              <td>06:45</td>
+              <td>21:00</td>
+              <td>12 分钟</td>
+              <td>26℃</td>
+              <td>学生优惠时段</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于夏季里的公交车，乘客最常问的问题</h2>
+        <p>点击问题即可展开答案，内容涵盖车费、空调、物品存放与高峰期乘车等常见疑问。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夏季里的公交车全程空调开放吗？</button>
+          <div class="faq-a">
+            <p>是的。夏季里的公交车在气温达到 28℃ 以上时全程开启空调，车厢目标温度设定为 26℃。临水线、通勤线与高校线均已加装恒温控制系统，车厢内温差控制在 2℃ 以内。若遇到车辆检修，站台会提前张贴替代班次提示。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">高温天气等车太久怎么办？</button>
+          <div class="faq-a">
+            <p>夏季里的公交车在 12:00 至 15:00 之间会根据实时客流动态加密班次。乘客也可使用站台电子屏查看下趟车到站时间，或在沿线 156 处遮阳候车棚内等待。若候车超过 15 分钟，可致电服务热线反馈，调度中心会记录并调整发车间隔。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">车上可以携带冰饮和水果吗？</button>
+          <div class="faq-a">
+            <p>可以携带密封包装的饮品与水果，但请勿在车厢内食用汤汁类、气味较浓的食物。夏季里的公交车为密闭空调环境，饮食气味散得慢，容易影响同车乘客。液体容器建议拧紧瓶盖，避免刹车时洒出。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夏季里的公交车有学生和长者优惠吗？</button>
+          <div class="faq-a">
+            <p>高校绿道线在暑期实行学生优惠时段票价，持有效学生证件即可享受。年满 60 周岁的乘客在非高峰时段享受免费乘车，高峰时段半价。优惠信息以站台公告与车内显示屏为准，具体以当日公示为准。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雨天与高温同时出现时线路会调整吗？</button>
+          <div class="faq-a">
+            <p>夏季雷阵雨频发，夏季里的公交车遇积水路段会启动临时绕行方案，并通过站台电子屏与车内广播提前告知下一站变化。乘客可在站台查看绕行图示，或提前一站下车步行至目的地。绕行期间票价不变。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 乘客声音 -->
+  <section id="community" class="community" aria-labelledby="communityTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2 id="communityTitle">乘客声音：他们这样评价夏季里的公交车</h2>
+        <p>来自通勤族、学生、老人与游客的真实乘车感受，也可以为喜欢的点评点赞或收藏。</p>
+      </div>
+
+      <article class="card comment-card">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div class="who"><b>林女士</b><span>通勤族 · 每日乘坐 93 路</span></div>
+        </div>
+        <p class="comment-body">“早晚两趟都不用挤，夏季里的公交车空调特别稳。车厢里没有那种闷热的气味，座位也干净。我习惯在车上补十分钟睡眠，到站前被广播叫醒。”</p>
+        <div class="comment-tools">
+          <button class="mini-btn like-btn" type="button" data-count="38">👍 <span class="num">38</span></button>
+          <button class="mini-btn favorite-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card comment-card">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div class="who"><b>陈同学</b><span>大学生 · 暑期留校</span></div>
+        </div>
+        <p class="comment-body">“68 路上有直饮水口，这个设计太贴心了。夏季里的公交车从校门口直达湿地公园，周末带同学去环湖，一路上树荫不断，车里比宿舍凉快。”</p>
+        <div class="comment-tools">
+          <button class="mini-btn like-btn" type="button" data-count="52">👍 <span class="num">52</span></button>
+          <button class="mini-btn favorite-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card comment-card">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div class="who"><b>周师傅</b><span>退休居民 · 每周三次就医出行</span></div>
+        </div>
+        <p class="comment-body">“年纪大了怕晒，夏季里的公交车车门边有喷雾，等车的时候也有棚子。司机看到老人上车会多等一会儿，这一点让家里人很放心。”</p>
+        <div class="comment-tools">
+          <button class="mini-btn like-btn" type="button" data-count="71">👍 <span class="num">71</span></button>
+          <button class="mini-btn favorite-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <button class="mini-btn toggle-more" type="button" aria-expanded="false">展开更多</button>
+        </div>
+        <div class="comment-extra">
+          <p class="comment-body" style="margin:0">“补充一句：建议车内在靠门立柱上多贴几张防滑提示，夏天穿凉鞋上下车，雨天踏板容易踩滑。”</p>
+        </div>
+      </article>
+
+      <article class="card comment-card">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">吴</span>
+          <div class="who"><b>吴先生</b><span>外地游客 · 周末短途游</span></div>
+        </div>
+        <p class="comment-body">“落脚城市第一天就坐了 12 路，临江那一段风景很好看。夏季里的公交车报站清楚，车厢里还有线路图，不熟悉路也能坐明白。”</p>
+        <div class="comment-tools">
+          <button class="mini-btn like-btn" type="button" data-count="29">👍 <span class="num">29</span></button>
+          <button class="mini-btn favorite-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <div class="more-comments">
+        <button class="btn btn-ghost" id="loadMore" type="button" style="color:var(--brand-dark);border-color:var(--brand);background:#fff">加载更多乘客点评</button>
+      </div>
+
+      <div id="extraComment" style="display:none;margin-top:1rem"></div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅夏季出行提醒</h2>
+          <p>接收夏季里的公交车班次调整、高温预警与清凉线路推荐，每周一封，随时可退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label class="sr-only" for="subEmail">邮箱地址</label>
+            <input type="email" id="subEmail" placeholder="请输入邮箱地址" required>
+            <button type="submit">订阅提醒</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>夏季里的公交车</h3>
+        <p style="margin:0;color:#a9d2d8">专注夏季公交出行服务与线路信息整理，让每一次高温天的通勤都更从容、更清凉。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#tips">高温乘车要点</a></li>
+          <li><a href="#routes">清凉线路推荐</a></li>
+          <li><a href="#timetable">班次时刻表</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <ul>
+          <li>服务热线：400-000-2026</li>
+          <li>运营时间：06:30–23:10</li>
+          <li>调度中心：城区公交枢纽三楼</li>
+          <li>投诉建议：service@example.com</li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注提示</h3>
+        <ul>
+          <li>高温橙色预警时段加密班次</li>
+          <li>暴雨天气关注绕行公告</li>
+          <li>暑期学生优惠时段已上线</li>
+          <li>遮阳候车棚覆盖持续扩展</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夏季里的公交车 版权所有</span>
+      <span>页面更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- 线路筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var routeSearch = document.getElementById('routeSearch');
+  var routeCards = Array.prototype.slice.call(document.querySelectorAll('.route-card'));
+  var routeEmpty = document.getElementById('routeEmpty');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (routeSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    routeCards.forEach(function(card){
+      var catMatch = (currentFilter === 'all') || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-keyword') + ' ' + card.textContent).toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var show = catMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    routeEmpty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  routeSearch.addEventListener('input', applyFilters);
+
+  /* ---------- 点赞（含状态与数字变化） ---------- */
+  function bindLike(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      if(numEl){
+        var base = parseInt(numEl.getAttribute('data-base') || numEl.textContent, 10);
+        numEl.setAttribute('data-base', base);
+        numEl.textContent = liked ? base + 1 : base;
+      }
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(bindLike);
+
+  /* ---------- 收藏切换 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.favorite-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+  var toastTimer = null;
+  var toast = document.getElementById('toast');
+
+  Array.prototype.slice.call(document.querySelectorAll('.copy-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      }else{
+        fallbackCopy(url); done();
+      }
+    });
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 评论展开 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.toggle-more')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.comment-card');
+      var extra = card.querySelector('.comment-extra');
+      var open = extra.classList.toggle('show');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起' : '展开更多';
+    });
+  });
+
+  /* ---------- 加载更多点评 ---------- */
+  var loadMore = document.getElementById('loadMore');
+  var extraComment = document.getElementById('extraComment');
+  var extraLoaded = false;
+  loadMore.addEventListener('click', function(){
+    if(extraLoaded){ return; }
+    extraLoaded = true;
+    extraComment.style.display = 'block';
+    extraComment.innerHTML =
+      '<article class="card comment-card">' +
+        '<div class="comment-head">' +
+          '<span class="avatar" aria-hidden="true">沈</span>' +
+          '<div class="who"><b>沈先生</b><span>骑行爱好者 · 转乘公交通勤</span></div>' +
+        '</div>' +
+        '<p class="comment-body">“骑行到站台再换乘，夏季里的公交车能带上折叠自行车，这一点太方便了。车厢里专门有固定卡槽，不会挡住通道。”</p>' +
+        '<div class="comment-tools">' +
+          '<button class="mini-btn like-btn" type="button" data-count="17">👍 <span class="num">17</span></button>' +
+        '</div>' +
+      '</article>' +
+      '<article class="card comment-card">' +
+        '<div class="comment-head">' +
+          '<span class="avatar" aria-hidden="true">赵</span>' +
+          '<div class="who"><b>赵阿姨</b><span>社区志愿引导员</span></div>' +
+        '</div>' +
+        '<p class="comment-body">“我们社区门口新增了一处遮阳候车棚，夏季里的公交车到站时还有志愿者引导老人上车，整个夏天下来秩序都很好。”</p>' +
+        '<div class="comment-tools">' +
+          '<button class="mini-btn like-btn" type="button" data-count="24">👍 <span class="num">24</span></button>' +
+        '</div>' +
+      '</article>';
+    Array.prototype.slice.call(extraComment.querySelectorAll('.like-btn')).forEach(bindLike);
+    loadMore.textContent = '已加载全部点评';
+    loadMore.disabled = true;
+    loadMore.style.opacity = '.6';
+    loadMore.style.cursor = 'default';
+    showToast('已加载更多乘客点评');
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！提醒信息将发送至 ' + val + '。';
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xiajiligongjiaoche.example/#website",
+      "url": "https://www.xiajiligongjiaoche.example/",
+      "name": "夏季里的公交车",
+      "description": "夏季里的公交车专题，介绍夏季公交出行指南、高温乘车注意事项、公交线路避暑贴士与早晚班次信息。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.xiajiligongjiaoche.example/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.xiajiligongjiaoche.example/#organization",
+      "name": "夏季里的公交车",
+      "url": "https://www.xiajiligongjiaoche.example/",
+      "logo": "https://www.xiajiligongjiaoche.example/logo.png",
+      "description": "专注夏季公交出行服务与线路信息整理的品牌平台。",
+      "areaServed": "中国",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "400-000-2026",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.xiajiligongjiaoche.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "夏季里的公交车全程空调开放吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "夏季里的公交车在气温达到 28℃ 以上时全程开启空调，车厢目标温度设定为 26℃，临水线、通勤线与高校线均已加装恒温控制系统。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "高温天气等车太久怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "夏季里的公交车在 12:00 至 15:00 之间会根据实时客流动态加密班次，乘客可在沿线遮阳候车棚内等待，并通过站台电子屏查看下趟车到站时间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "车上可以携带冰饮和水果吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以携带密封包装的饮品与水果，但请勿在车厢内食用汤汁类或气味较浓的食物，液体容器建议拧紧瓶盖。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "夏季里的公交车有学生和长者优惠吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "高校绿道线暑期实行学生优惠时段票价，年满 60 周岁的乘客在非高峰时段免费乘车、高峰时段半价，具体以站台公告为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "雨天与高温同时出现时线路会调整吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "遇积水路段会启动临时绕行方案，并通过站台电子屏与车内广播提前告知下一站变化，绕行期间票价不变。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
