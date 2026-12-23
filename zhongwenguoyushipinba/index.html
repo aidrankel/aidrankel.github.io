@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文国语视频_高清资源在线观看_中文音频影视推荐</title>
+<meta name="description" content="中文国语视频官方平台，提供高清国语纪录片、动画、有声剧与独家花絮，按普通话配音、中文字幕与儿童动画专题分类，支持在线播放与收藏。">
+<meta name="keywords" content="中文国语视频,国语配音,高清视频,纪录片,动画,有声剧,中文字幕">
+<meta name="author" content="中文国语视频">
+<meta property="og:title" content="中文国语视频_高清资源在线观看_中文音频影视推荐">
+<meta property="og:description" content="中文国语视频官方平台，高清国语纪录片、动画与有声剧，普通话配音与中文字幕一站观看。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a63'/%3E%3Cpath d='M25 20l20 12-20 12z' fill='%23f7b13d'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --brand:#1f3a63;
+    --brand-2:#2f5f9e;
+    --accent:#f7b13d;
+    --accent-2:#e88a2d;
+    --ink:#1b2432;
+    --ink-2:#3c4a5e;
+    --muted:#6b7a90;
+    --line:#dfe6f0;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --shadow:0 8px 28px rgba(31,58,99,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover{color:var(--accent-2);}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  ::selection{background:var(--accent);color:#1b2432;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand);}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem);color:var(--ink);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+
+  /* ===== 头部 ===== */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:1rem;
+    min-height:66px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.06rem;color:var(--brand);
+    letter-spacing:.3px;white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;flex:0 0 auto;
+  }
+  .logo-mark svg{width:16px;height:16px;fill:var(--accent);}
+  .nav{margin-left:auto;}
+  .nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+  .nav a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-2);font-size:.93rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:#eaf0f9;color:var(--brand);}
+  .nav a.active{background:var(--brand);color:#fff;}
+  .nav-toggle{
+    display:none;margin-left:auto;
+    width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+    background:#fff;cursor:pointer;position:relative;
+  }
+  .nav-toggle span,.nav-toggle::before,.nav-toggle::after{
+    content:"";position:absolute;left:50%;transform:translateX(-50%);
+    width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;
+  }
+  .nav-toggle::before{top:13px;}
+  .nav-toggle span{top:19px;}
+  .nav-toggle::after{top:25px;}
+  .nav-toggle[aria-expanded="true"]::before{top:19px;transform:translateX(-50%) rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span{opacity:0;}
+  .nav-toggle[aria-expanded="true"]::after{top:19px;transform:translateX(-50%) rotate(-45deg);}
+
+  /* ===== 首屏 ===== */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#16305a 0%,#1f3a63 45%,#2c5490 100%);
+    color:#eaf1fb;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(650px 320px at 85% 15%,rgba(247,177,61,.28),transparent 70%),
+               radial-gradient(520px 300px at 8% 85%,rgba(76,140,220,.35),transparent 72%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+    padding:3.4rem 0 3.8rem;
+  }
+  .hero h1{
+    font-size:clamp(1.75rem,4vw,2.7rem);
+    color:#fff;letter-spacing:.5px;margin-bottom:1rem;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero p{color:#c9d8ee;font-size:1.02rem;max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#1b2432;box-shadow:0 8px 20px rgba(247,177,61,.32);}
+  .btn-primary:hover{background:#ffbe54;transform:translateY(-2px);color:#1b2432;}
+  .btn-ghost{background:rgba(255,255,255,.10);color:#eaf1fb;border-color:rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+  .hero-figure{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+    border-radius:22px;padding:.7rem;box-shadow:0 22px 50px rgba(8,20,40,.4);
+  }
+  .hero-figure img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .hero-figure figcaption{font-size:.8rem;color:#b8c9e4;padding:.55rem .3rem .15rem;}
+  .stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+    margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18);
+  }
+  .stat b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2;}
+  .stat span{font-size:.82rem;color:#b9c9e2;}
+
+  /* ===== 通用区块 ===== */
+  section{padding:3.4rem 0;}
+  .sec-head{max-width:760px;margin-bottom:1.9rem;}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+    color:var(--accent-2);background:#fdf1dc;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  .alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+  /* ===== 筛选与卡片 ===== */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.85rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+  }
+  .search-box{position:relative;flex:1 1 240px;min-width:200px;}
+  .search-box input{
+    width:100%;padding:.62rem .9rem .62rem 2.3rem;border:1px solid var(--line);
+    border-radius:10px;font-size:.94rem;font-family:inherit;background:#f8fafd;color:var(--ink);
+  }
+  .search-box input:focus{background:#fff;border-color:var(--brand-2);}
+  .search-box::before{
+    content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+    font-size:1.05rem;color:var(--muted);
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);font-size:.87rem;cursor:pointer;font-family:inherit;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .result-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem;}
+
+  .grid-cards{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.4rem;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d7ef;}
+  .card-media{position:relative;overflow:hidden;background:#eaeff8;}
+  .card-media img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s;}
+  .card:hover .card-media img{transform:scale(1.05);}
+  .badge{
+    position:absolute;top:.7rem;left:.7rem;
+    background:rgba(31,58,99,.9);color:#fff;font-size:.74rem;font-weight:600;
+    padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+  }
+  .badge.hot{background:rgba(232,138,45,.94);}
+  .card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.45rem;font-size:1.03rem;}
+  .card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.85rem;flex:1;}
+  .card-meta{
+    display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+    font-size:.82rem;color:var(--muted);
+  }
+  .dot{width:4px;height:4px;border-radius:50%;background:#c3cfdf;}
+  .card-foot{
+    display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+    border-top:1px dashed var(--line);margin-top:.85rem;padding-top:.75rem;
+  }
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.34rem;
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.3rem .72rem;font-size:.83rem;color:var(--ink-2);cursor:pointer;
+    font-family:inherit;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f3f7fd;}
+  .icon-btn.liked{background:#fdeceb;border-color:#e88a7f;color:#c0392b;}
+  .icon-btn.saved{background:#eaf4ff;border-color:#88b4e6;color:var(--brand);}
+  .empty-tip{
+    display:none;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.95rem;
+  }
+  .empty-tip.show{display:block;}
+
+  /* ===== 特色列表 ===== */
+  .feature-list{display:grid;gap:1.5rem;}
+  .feature{
+    display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);
+    gap:1.8rem;align-items:center;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.1rem;transition:box-shadow .25s;
+  }
+  .feature:hover{box-shadow:var(--shadow);}
+  .feature:nth-child(even){grid-template-columns:minmax(0,.58fr) minmax(0,.42fr);}
+  .feature:nth-child(even) .feature-media{order:2;}
+  .feature-media img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .feature-txt{padding:.4rem .6rem;}
+  .feature-txt .kicker{font-size:.78rem;color:var(--accent-2);font-weight:700;letter-spacing:.08em;}
+  .feature-txt h3{margin:.35rem 0 .6rem;}
+
+  /* ===== 数据条 ===== */
+  .numbers{
+    background:linear-gradient(135deg,#1b3157 0%,#274c86 100%);
+    color:#e8f0fb;
+  }
+  .numbers .wrap{padding:2.9rem 0;}
+  .num-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.6rem;text-align:center;}
+  .num-item b{display:block;font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--accent);line-height:1.2;}
+  .num-item span{font-size:.88rem;color:#b9c9e2;}
+
+  /* ===== 资讯时间线 ===== */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+  .timeline li{position:relative;padding:0 0 1.6rem 1.5rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-8px;top:.5rem;width:14px;height:14px;border-radius:50%;
+    background:#fff;border:3px solid var(--accent);box-shadow:0 0 0 4px #fff;
+  }
+  .timeline time{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand-2);margin-bottom:.2rem;}
+  .timeline h3{font-size:1.02rem;margin-bottom:.35rem;}
+  .timeline p{font-size:.92rem;margin:0;}
+
+  /* ===== FAQ ===== */
+  .faq{display:grid;gap:.85rem;max-width:900px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    font-family:inherit;transition:background .2s;
+  }
+  .faq-q:hover{background:#f6f9fe;}
+  .faq-q .plus{
+    flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+    background:#eaf0f9;color:var(--brand);display:grid;place-items:center;
+    font-size:.95rem;font-weight:700;transition:transform .25s,background .25s;
+  }
+  .faq-item.open .plus{transform:rotate(45deg);background:var(--accent);color:#1b2432;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+  .faq-a p{padding:0 1.15rem 1.05rem;margin:0;font-size:.93rem;}
+
+  /* ===== 订阅/CTA ===== */
+  .cta{
+    background:#fff;border:1px solid var(--line);border-radius:22px;
+    padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .cta form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .cta input{
+    flex:1 1 200px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+    font-size:.94rem;font-family:inherit;background:#f8fafd;
+  }
+  .form-msg{font-size:.85rem;margin:.7rem 0 0;min-height:1.2em;color:var(--brand-2);font-weight:600;}
+
+  /* ===== 页脚 ===== */
+  .site-footer{background:#152a4a;color:#b5c6e0;padding:2.8rem 0 1.6rem;font-size:.9rem;}
+  .footer-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;
+    padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  .site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  .site-footer a{color:#b5c6e0;}
+  .site-footer a:hover{color:var(--accent);}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+    padding-top:1.3rem;font-size:.84rem;color:#8fa4c2;
+  }
+
+  /* ===== 悬浮按钮 & Toast ===== */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(31,58,99,.35);
+    opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .to-top:hover{background:var(--brand-2);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:rgba(21,42,74,.96);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+    font-size:.9rem;z-index:90;opacity:0;visibility:hidden;transition:.28s;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+    .hero-figure{order:-1;}
+    .feature,.feature:nth-child(even){grid-template-columns:1fr;}
+    .feature:nth-child(even) .feature-media{order:0;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 28px rgba(31,58,99,.12);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    .nav.open{max-height:420px;}
+    .nav ul{flex-direction:column;padding:.7rem 1rem 1rem;gap:.2rem;}
+    .nav a{padding:.7rem .9rem;border-radius:10px;}
+    section{padding:2.6rem 0;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .cta{padding:1.6rem;}
+    .card-foot{flex-wrap:wrap;}
+  }
+  @media (max-width:480px){
+    .grid-cards{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr;}
+    .toolbar{padding:.7rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中文国语视频 首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg>
+      </span>
+      中文国语视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured" class="active">精选专题</a></li>
+        <li><a href="#library">内容库</a></li>
+        <li><a href="#voice">国语配音</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1>中文国语视频：把<em>普通话声音</em>留给每一段好画面</h1>
+        <p>中文国语视频是一个专注国语内容的中文视频平台。我们整理高清纪录片、国语动画、有声剧舞台实况与幕后访谈，全部提供普通话配音与规范中文字幕，并标注语速、用词难度与适看年龄，方便家庭、课堂与通勤场景直接找到合适入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入内容库</a>
+          <a class="btn btn-ghost" href="#voice">了解配音制作</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4,860+</b><span>国语视频条目</span></div>
+          <div class="stat"><b>120 位</b><span>签约国语配音员</span></div>
+          <div class="stat"><b>98.6%</b><span>字幕校对通过率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70"
+             alt="中文国语视频平台的高清播放界面与家庭观影场景" width="1200" height="750" loading="eager">
+        <figcaption>国语配音精修版的放映厅实景，观众可切换配音版本与字幕层级。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 精选专题 -->
+  <section id="featured">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">精选专题</span>
+        <h2>中文国语视频本月三部主推内容</h2>
+        <p>每一期专题都围绕一个可讲述的普通话母题展开，兼顾画面质感与语言表达。从山野纪实到城市家庭，从儿童动画到舞台实况，专题页会同步给出配音班底、时长分段与观看建议，让编辑部对中文国语视频的选片标准一目了然。</p>
+      </div>
+
+      <div class="feature-list">
+        <article class="feature">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=70"
+                 alt="中文国语视频自然纪录片中的高山云海航拍画面" width="1000" height="625" loading="lazy">
+          </div>
+          <div class="feature-txt">
+            <span class="kicker">自然纪实 · 国语配音精修版</span>
+            <h3>《云岭回声》：十二集高原生态纪录</h3>
+            <p>摄制组在西南山地连续驻留十一个月，用普通话旁白与地方采风录音共同推进叙事。中文国语视频团队为本片重录了两版解说：一版语速偏慢、适合长辈观看；一版语句压缩、更适合通勤碎片收听。片中所有生僻动植物名称均附注音与释义，字幕按“术语层”和“对白层”分开校对，观众可以自由开启。</p>
+            <p>专题页同时收录了三位解说员的用声笔记，讲述如何处理高原风声、鸟鸣与喘息段落，这些细节让国语视频的声音层次远比单纯翻译配音丰富。</p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=70"
+                 alt="中文国语视频儿童国语动画的温馨手绘风格场景" width="1000" height="625" loading="lazy">
+          </div>
+          <div class="feature-txt">
+            <span class="kicker">亲子动画 · 标准普通话配音</span>
+            <h3>《小院里的风》：适合朗读的国语动画</h3>
+            <p>这是一部以四季节气为主线的家庭动画短剧。制作方只邀请普通话一级甲等配音员参与，句子长度控制在少儿易跟读的范围，语气词与停顿都做了标注。中文国语视频在播放器里加入了“跟读模式”：每句对白结束后留出两秒空白，孩子可以照着字幕复述，家长不必再暂停操作。</p>
+            <p>我们希望中文国语视频不只是播放器，也是语言练习的脚手架。因此这部作品的所有旁白文本都可展开查看，配音员还录制了分句示范音频。</p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7ea0d7cf1a55?auto=format&fit=crop&w=1000&q=70"
+                 alt="中文国语视频收录的舞台实况与国语话剧演出画面" width="1000" height="625" loading="lazy">
+          </div>
+          <div class="feature-txt">
+            <span class="kicker">舞台实况 · 多机位中文字幕</span>
+            <h3>《胡同口三人》：一场没有扩音的话剧</h3>
+            <p>作品原本是为三百座小剧场写的，演员全程不使用扩音设备，靠气息和节奏把台词送到最后一排。转为中文国语视频内容时，我们保留了现场环境声，同时新增五机位剪辑与逐句时间码，方便观众在原声与清晰人声之间切换。</p>
+            <p>评论区开放了台词讨论区，观众可以标记自己印象最深的一句对白，系统会统计高频句子并展示在专题页侧栏。这样的设计让一部舞台作品在中文国语视频平台上获得了延展的生命力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容库 -->
+  <section id="library" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">内容库</span>
+        <h2>按类型与观看需求筛选中文国语视频</h2>
+        <p>下方内容按主题归类，支持关键词过滤与标签切换。所有条目均为国语配音或原声国语版本，配有中文字幕与时长说明。输入关键词即可实时过滤卡片，也可用标签快速圈定范围。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索国语视频内容</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、配音员或主题，例如：纪录片、节气、解说" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="纪录片" aria-pressed="false">纪录片</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="有声剧" aria-pressed="false">有声剧</button>
+          <button class="chip" data-tag="访谈" aria-pressed="false">访谈</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 8 条内容。</p>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-tag="纪录片" data-title="大河上游 国语纪录片 解说">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频纪录片《大河上游》的河谷航拍画面" width="800" height="450" loading="lazy">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>大河上游</h3>
+            <p>三集河谷人文纪录，国语解说克制而绵长，适合夜间静听。附水源科普字幕层。</p>
+            <div class="card-meta"><span>3 集</span><span class="dot"></span><span>每集 42 分钟</span><span class="dot"></span><span>语速偏慢</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="286" aria-pressed="false">♡ <span>286</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="小院里的风 节气动画 普通话配音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频少儿动画《小院里的风》中的林间场景" width="800" height="450" loading="lazy">
+            <span class="badge hot">亲子推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>小院里的风</h3>
+            <p>二十四节气主题动画，标准普通话配音并附跟读间隔，适合朗读与语言启蒙。</p>
+            <div class="card-meta"><span>24 集</span><span class="dot"></span><span>每集 8 分钟</span><span class="dot"></span><span>少儿适宜</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="412" aria-pressed="false">♡ <span>412</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="有声剧" data-title="胡同口三人 话剧 国语舞台">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频收录的话剧实况中演员对话场景" width="800" height="450" loading="lazy">
+            <span class="badge">有声剧</span>
+          </div>
+          <div class="card-body">
+            <h3>胡同口三人</h3>
+            <p>无扩音小剧场的多机位实录，保留现场气息，附逐句时间码与台词讨论区。</p>
+            <div class="card-meta"><span>1 场</span><span class="dot"></span><span>97 分钟</span><span class="dot"></span><span>原声国语</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="198" aria-pressed="false">♡ <span>198</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="访谈" data-title="配音员的耳朵 国语配音 访谈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频访谈节目中的录音棚与配音员工作画面" width="800" height="450" loading="lazy">
+            <span class="badge">访谈</span>
+          </div>
+          <div class="card-body">
+            <h3>配音员的耳朵</h3>
+            <p>十二位国语配音员谈气息控制、角色贴脸与字幕停顿，是理解配音行业的第一手记录。</p>
+            <div class="card-meta"><span>12 集</span><span class="dot"></span><span>每集 22 分钟</span><span class="dot"></span><span>幕后</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="341" aria-pressed="false">♡ <span>341</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-title="云岭回声 高原生态 国语解说">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频纪录片《云岭回声》的高原生态风景" width="800" height="450" loading="lazy">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>云岭回声</h3>
+            <p>高原生态纪录片，双版本国语解说并存，生僻术语附注音释义，适合慢速观看。</p>
+            <div class="card-meta"><span>12 集</span><span class="dot"></span><span>每集 38 分钟</span><span class="dot"></span><span>双版本</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="520" aria-pressed="false">♡ <span>520</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="纸船与河 国产动画 国语配音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频国产动画《纸船与河》的水面手绘画面" width="800" height="450" loading="lazy">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>纸船与河</h3>
+            <p>手绘质感的国风短片合集，旁白由青年配音员演绎，情绪层次细腻适合反复观看。</p>
+            <div class="card-meta"><span>8 集</span><span class="dot"></span><span>每集 12 分钟</span><span class="dot"></span><span>国风</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="244" aria-pressed="false">♡ <span>244</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="有声剧" data-title="长夜书店 广播剧 国语">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频广播剧《长夜书店》中的书库与暖光场景" width="800" height="450" loading="lazy">
+            <span class="badge">有声剧</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜书店</h3>
+            <p>多人广播剧，环境声与国语对白分层混音，适合夜间收听与睡前放松。</p>
+            <div class="card-meta"><span>16 集</span><span class="dot"></span><span>每集 28 分钟</span><span class="dot"></span><span>立体声</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="367" aria-pressed="false">♡ <span>367</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="访谈" data-title="字幕校对手记 中文字幕 访谈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70"
+                 alt="中文国语视频字幕校对团队的讨论场景" width="800" height="450" loading="lazy">
+            <span class="badge">访谈</span>
+          </div>
+          <div class="card-body">
+            <h3>字幕校对手记</h3>
+            <p>从听写到定稿的完整流程拆解，讲清中文字幕如何在准确与可读之间取得平衡。</p>
+            <div class="card-meta"><span>6 集</span><span class="dot"></span><span>每集 18 分钟</span><span class="dot"></span><span>行业</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="156" aria-pressed="false">♡ <span>156</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的中文国语视频内容，试试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <!-- 国语配音 -->
+  <section id="voice">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">制作标准</span>
+        <h2>中文国语视频的国语配音与字幕规范</h2>
+        <p>一部国语视频是否耐看，往往不取决于口音是否标准，而取决于声音是否与画面同频。我们的制作规范分为选音、录音、校对、混音四步，每一步都有可查的痕迹。</p>
+      </div>
+
+      <div class="grid-cards">
+        <div class="card">
+          <div class="card-body">
+            <h3>选音：先贴脸，再贴口型</h3>
+            <p>配音员试音时先不看画面，只读三十秒独白，由声学评审判断音色年龄与情绪底色。通过后再进入对白匹配，避免一开口就让观众出戏。中文国语视频会为同一角色保留两名备选，用于长片后期调整。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>录音：保留真实呼吸</h3>
+            <p>普通话解说不必追求绝对干净，人物说话时的呼吸、迟疑与笑意都是画面的一部分。棚内录制采用近讲与远讲双轨，后期由混音师决定保留多少环境气息，让声音既清楚又不干涩。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>校对：字幕不抢画面</h3>
+            <p>中文字幕每行不超过十八字，句中停顿与画面切换对齐。术语首次出现附简短释义，之后只保留主体词。校对实行双人互审，任何人改动都要写明理由，确保国语视频字幕既准确又便于阅读。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>混音：让对白有空间感</h3>
+            <p>解说轨与音乐轨严格分层，人声在关键句子前保留半拍呼吸空间。动画与纪录片使用不同的动态处理方式，前者强调清晰，后者强调空间。成品输出前要进行小音量与低音质试听，保证人人听得清。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="numbers" aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="num-grid">
+        <div class="num-item"><b>3,200</b><span>小时国语视频母带</span></div>
+        <div class="num-item"><b>6 条</b><span>可切换字幕轨道</span></div>
+        <div class="num-item"><b>24h</b><span>字幕差错响应</span></div>
+        <div class="num-item"><b>120+</b><span>合作国语配音员</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 动态资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">动态资讯</span>
+        <h2>中文国语视频近期动态与内容更新</h2>
+        <p>以下为平台在 2026 年 11 月至 12 月的更新记录，包含新片上架、配音班底调整与字幕校对规则修订，帮助长期用户追踪内容变化。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>《云岭回声》第二解说版本上线</h3>
+          <p>新版解说压缩了句间冗余，整体时长缩短约六分钟，适合通勤收听。原有慢速版本继续保留，用户可在播放器右上角切换。中文国语视频同时更新了片中二十三个植物名称的注音释义。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>亲子动画专区新增跟读模式</h3>
+          <p>《小院里的风》全季加入跟读间隔，每句对白后留出两秒空白，字幕可按整句或分句显示。家长反馈这一功能减少了反复暂停的麻烦，专区也在同一天补充了朗读文本下载入口。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>字幕校对规则第三次修订</h3>
+          <p>本次修订明确了数字、专名与方言词的书写标准，并规定同一部作品中的人称代词写法必须统一。修订文档已同步给全部校对人员，历史内容的复查将分三批完成。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>《配音员的耳朵》第二季录制完成</h3>
+          <p>本季邀请十二位长期从事国语配音的录音师与演员，讨论角色配音中的年龄感处理。节目保留了大量现场试音片段，听众可以直观比较三种不同音色的方案差异。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-01">2026 年 11 月 1 日</time>
+          <h3>内容库标签体系升级</h3>
+          <p>原有单层分类调整为类型标签与观看场景双层结构，新增“课堂可用”“静听向”“多人同看”等标记。筛选工具栏同时支持关键词与标签叠加过滤，结果数量实时提示。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于中文国语视频的观看与使用问题</h2>
+        <p>以下问题来自用户支持记录，涵盖配音版本切换、字幕显示、收藏同步与内容建议提交等常见场景。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一部作品为什么会有多个国语配音版本？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同版本对应不同的观看场景。慢速版本语句完整、停顿充足，适合长辈与语言学习；精修版本压缩冗余、节奏更紧，适合通勤收听。中文国语视频会在详情页标明每版的时长差异与适用人群，播放器内可随时切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文字幕可以只看对白不看术语吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们的字幕按层制作，对白层与术语层相互独立。纪录片类内容默认关闭术语层，动画与科普内容默认开启。字幕设置入口在播放器右下角，选择后自动记住，下次打开同一部作品无需重复操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会在设备之间同步吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录后收藏与点赞记录会随账号同步，未登录时保存在本地浏览器。同步通常在操作后几十秒内完成，如果出现不一致，可以刷新收藏页触发一次手动拉取。中文国语视频不会因为同步延迟而丢失本地记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何推荐我们认为值得配音的片子？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面底部提供订阅与建议入口，填写片名、现有语言版本与推荐理由即可提交。编辑团队每周整理一次，进入待评估池后会回复邮件说明当前进度。被采纳的推荐会在动态资讯中公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国语配音会不会覆盖原作声音？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。原声轨始终保留在列表中，双语切换与音量比例均可调节。对于舞台实录这类声音本身构成作品的内容，我们默认使用原声，只做清晰度修复，不添加额外解说。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="sec-tag">内容订阅</span>
+          <h2>每周一封国语视频更新信</h2>
+          <p>输入邮箱，我们会把当周新增的中文国语视频条目、配音班底变化与字幕校订说明整理成一封短信发给你。不推送营销内容，可随时退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">电子邮箱</label>
+            <input id="email" type="email" placeholder="请输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>中文国语视频</h3>
+        <p style="color:#b5c6e0;font-size:.9rem;">一个专注国语内容的视频平台，提供高清纪录片、国语动画、有声剧与幕后访谈，坚持普通话配音与规范中文字幕并行。</p>
+      </div>
+      <div>
+        <h3>内容入口</h3>
+        <ul>
+          <li><a href="#featured">精选专题</a></li>
+          <li><a href="#library">内容库筛选</a></li>
+          <li><a href="#voice">配音制作标准</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">标签与关键词筛选</a></li>
+          <li><a href="#voice">字幕轨道说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@guoyu-video.example</li>
+          <li>工作时间：周一至周五 9:30–18:00</li>
+          <li>内容建议：每周汇总一次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文国语视频 · 保留所有权利</span>
+      <span>国语配音 · 中文字幕 · 高清观看</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"中文国语视频",
+      "url":"https://guoyu-video.example/",
+      "inLanguage":"zh-CN",
+      "description":"中文国语视频官方平台，提供高清国语纪录片、动画、有声剧与幕后访谈，支持普通话配音与中文字幕。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://guoyu-video.example/#library?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"中文国语视频",
+      "url":"https://guoyu-video.example/",
+      "description":"专注国语配音与中文字幕的视频内容平台。",
+      "email":"hello@guoyu-video.example",
+      "foundingDate":"2026-11-01"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前显示 ' + visible + ' 条内容。';
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  var timer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+        span.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+        span.textContent = base + 1;
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', (!isOpen) ? 'true' : 'false');
+      a.style.maxHeight = (!isOpen) ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('email');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formMsg.style.color = '#c0392b';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一封更新信将发送至 ' + val;
+    formMsg.style.color = '#1f3a63';
+    showToast('订阅成功，感谢关注中文国语视频');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+</body>
+</html>
