@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本星辰影院_私人影院观影新风尚_沉浸式影音体验推荐</title>
+<meta name="description" content="日本星辰影院专注于沉浸式观影体验，提供私人影院空间、专业影音系统与精选影单，一站式了解日本星辰影院的特色、服务与观影指南。">
+<meta name="keywords" content="日本星辰影院,私人影院,沉浸式观影,影音体验,精选影单">
+<meta name="author" content="日本星辰影院">
+<meta property="og:title" content="日本星辰影院_私人影院观影新风尚_沉浸式影音体验推荐">
+<meta property="og:description" content="日本星辰影院专注于沉浸式观影体验，提供私人影院空间、专业影音系统与精选影单。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181c33'/%3E%3Cpath d='M32 12l5.6 14.6L52 32l-14.4 5.4L32 52l-5.6-14.6L12 32l14.4-5.4z' fill='%23e8b04b'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "日本星辰影院",
+  "description": "日本星辰影院是专注沉浸式观影体验的品牌，提供私人影院空间、专业影音系统与精选影单。",
+  "slogan": "把每一次观影，做成一场星辰旅程",
+  "areaServed": "日本·中国",
+  "url": "https://www.xingchen-cinema.jp",
+  "sameAs": ["https://www.xingchen-cinema.jp/guide"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "日本星辰影院适合哪些人群？", "acceptedAnswer": {"@type": "Answer", "text": "适合情侣的私密观影、家庭周末时光、影迷的深度观影会，以及朋友聚会与小型活动。"}},
+    {"@type": "Question", "name": "如何预约日本星辰影院的影厅？", "acceptedAnswer": {"@type": "Answer", "text": "可通过官网预约入口填写人数、时段与偏好，工作人员会在确认后回电核对片单与设备。"}},
+    {"@type": "Question", "name": "日本星辰影院的影音设备支持哪些格式？", "acceptedAnswer": {"@type": "Answer", "text": "支持4K与1080P主流片源、HDR片源、5.1与全景声解码，并可按需切换字幕与画幅。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#151a2e;
+  --ink-soft:#3b425e;
+  --navy:#181c33;
+  --navy-2:#232a4a;
+  --gold:#e8b04b;
+  --gold-soft:#f6d68a;
+  --star:#6f8cff;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#e2e7f2;
+  --muted:#6b7391;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,28,51,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+:focus-visible{outline:3px solid var(--star);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a1a1a;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(24,28,51,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(232,176,75,.22);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.2rem;}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;font-size:1.14rem;letter-spacing:.5px;}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--gold),#ffdf9e);
+  display:grid;place-items:center;color:var(--navy);font-size:1rem;
+}
+.logo span{color:var(--gold);}
+nav.main-nav{margin-left:auto;}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;color:#dfe4f5;border-radius:10px;font-size:.94rem;
+  transition:background .25s,color .25s;
+}
+.nav-list a:hover,.nav-list a:focus{background:rgba(232,176,75,.18);color:var(--gold-soft);}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(232,176,75,.45);
+  color:var(--gold-soft);border-radius:10px;padding:.42rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(232,176,75,.14);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(circle at 78% 12%,#2f3a6b 0%,rgba(24,28,51,0) 55%),
+             radial-gradient(circle at 12% 88%,#3a2f57 0%,rgba(24,28,51,0) 52%),
+             linear-gradient(160deg,#181c33,#232a4a 58%,#1b2038);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(1.6px 1.6px at 18% 26%,rgba(255,255,255,.75),transparent),
+                   radial-gradient(1.4px 1.4px at 62% 16%,rgba(255,255,255,.6),transparent),
+                   radial-gradient(1.8px 1.8px at 84% 42%,rgba(246,214,138,.7),transparent),
+                   radial-gradient(1.3px 1.3px at 36% 68%,rgba(255,255,255,.5),transparent);
+  opacity:.75;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:4.6rem 0 5rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.18em;color:var(--gold-soft);
+  border:1px solid rgba(232,176,75,.45);border-radius:999px;padding:.28rem .8rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);line-height:1.28;margin:1.1rem 0 .9rem;
+  font-weight:800;letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--gold-soft);}
+.hero p.lead{color:#cfd6ee;font-size:1.02rem;max-width:34rem;margin:0 0 1.7rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#f7d78f);color:#20243c;box-shadow:0 8px 22px rgba(232,176,75,.28);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,176,75,.38);}
+.btn-ghost{border-color:rgba(255,255,255,.32);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2.1rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.82rem;color:#a9b2d2;}
+.hero-stats strong{display:block;font-size:1.42rem;color:#fff;font-weight:700;line-height:1.3;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:20px;border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 26px 60px rgba(0,0,0,.42);width:100%;object-fit:cover;aspect-ratio:4/3;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1rem;background:rgba(21,26,46,.92);
+  border:1px solid rgba(232,176,75,.4);border-radius:14px;padding:.7rem 1rem;
+  font-size:.8rem;color:var(--gold-soft);box-shadow:var(--shadow);
+}
+
+/* sections */
+section{padding:4.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-head .kicker{
+  font-size:.78rem;letter-spacing:.2em;color:var(--star);font-weight:700;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.45rem 0 .7rem;line-height:1.35;font-weight:800;}
+.section-head p{color:var(--muted);margin:0;}
+h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:700;}
+.alt{background:linear-gradient(180deg,#ffffff,#f7f9ff);}
+.dark{background:linear-gradient(160deg,#1a1f38,#242b4c);color:#dfe4f5;}
+.dark h2,.dark h3{color:#fff;}
+.dark .section-head p{color:#b6bedb;}
+.dark .kicker{color:var(--gold-soft);}
+
+/* why grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:0 4px 16px rgba(24,28,51,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(24,28,51,.12);border-color:rgba(232,176,75,.55);}
+.dark .card{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);box-shadow:none;}
+.dark .card p{color:#b6bedb;}
+.card .ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(111,140,255,.16),rgba(232,176,75,.2));
+  color:var(--navy);font-size:1.2rem;margin-bottom:.9rem;font-weight:700;
+}
+.dark .card .ico{color:var(--gold-soft);background:rgba(232,176,75,.16);}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* spaces */
+.space-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.space-card{
+  background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(24,28,51,.06);
+  transition:transform .25s,box-shadow .25s;
+}
+.space-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(24,28,51,.13);}
+.space-card img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s;}
+.space-card:hover img{transform:scale(1.04);}
+.space-body{padding:1.25rem 1.35rem 1.4rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem;}
+.tag{
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;
+  background:#eef1fb;color:#3f4a76;border:1px solid #dfe4f5;
+}
+.space-body p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+.space-meta{display:flex;gap:1rem;margin-top:1rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap;}
+.space-meta b{color:var(--navy);}
+
+/* film list + filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.filter-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#dfe4f5;
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{background:rgba(232,176,75,.18);border-color:rgba(232,176,75,.6);}
+.filter-btn.active{background:var(--gold);color:#1c2138;border-color:var(--gold);font-weight:700;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;align-items:center;}
+.search-box input{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;
+  padding:.45rem .9rem;border-radius:999px;font-size:.86rem;width:12rem;min-width:0;
+}
+.search-box input::placeholder{color:#9aa3c4;}
+.search-box input:focus{outline:2px solid var(--star);background:rgba(255,255,255,.14);}
+.film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.film{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;
+  padding:1.15rem 1.2rem;transition:transform .25s,border-color .25s,background .25s;
+}
+.film:hover{transform:translateY(-5px);border-color:rgba(232,176,75,.55);background:rgba(255,255,255,.09);}
+.film h3{font-size:1.02rem;margin-bottom:.35rem;}
+.film .cat{font-size:.74rem;color:var(--gold-soft);letter-spacing:.08em;}
+.film p{font-size:.9rem;color:#b6bedb;margin:.5rem 0 .9rem;}
+.film-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#9aa3c4;}
+.like-btn{
+  background:rgba(232,176,75,.14);border:1px solid rgba(232,176,75,.4);color:var(--gold-soft);
+  border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+.like-btn:hover{background:rgba(232,176,75,.3);transform:scale(1.05);}
+.like-btn.liked{background:var(--gold);color:#1c2138;border-color:var(--gold);font-weight:700;}
+.empty-note{grid-column:1/-1;text-align:center;color:#a9b2d2;padding:1.6rem;border:1px dashed rgba(255,255,255,.22);border-radius:14px;font-size:.9rem;}
+
+/* story / timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.2rem;
+  box-shadow:0 4px 16px rgba(24,28,51,.05);position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.8rem;font-weight:700;color:var(--star);letter-spacing:.1em;
+}
+.step h3{margin-top:.35rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.35rem;
+  box-shadow:0 6px 18px rgba(24,28,51,.05);display:flex;flex-direction:column;gap:.7rem;
+}
+.review .stars{color:var(--gold);letter-spacing:.14em;font-size:.9rem;}
+.review p{margin:0;color:var(--ink-soft);font-size:.93rem;flex:1;}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.avatar{
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--star),var(--gold-soft));color:#1c2138;font-weight:700;font-size:.8rem;
+}
+
+/* guide list */
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;align-items:start;}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(24,28,51,.05);}
+.article-card img{aspect-ratio:16/9;object-fit:cover;}
+.article-inner{padding:1.2rem 1.3rem 1.4rem;}
+.article-inner .date{font-size:.78rem;color:var(--star);letter-spacing:.06em;}
+.article-inner p{font-size:.92rem;color:var(--ink-soft);margin:.55rem 0 1rem;}
+.article-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  background:#eef1fb;border:1px solid #dfe4f5;color:#3f4a76;border-radius:999px;
+  padding:.3rem .8rem;font-size:.78rem;cursor:pointer;transition:background .2s,color .2s,transform .2s;
+}
+.mini-btn:hover{background:#e2e8fa;transform:translateY(-1px);}
+.mini-btn.on{background:var(--navy);color:#fff;border-color:var(--navy);}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+details.faq[open]{border-color:rgba(232,176,75,.7);box-shadow:0 10px 26px rgba(24,28,51,.08);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"＋";color:var(--gold);font-weight:700;font-size:1.05rem;transition:transform .25s;
+}
+details.faq[open] summary::after{content:"－";transform:rotate(0deg);}
+details.faq .ans{padding:0 0 1.05rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#232a4a,#181c33 70%);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  box-shadow:0 20px 50px rgba(24,28,51,.28);
+}
+.cta h2{margin:0 0 .5rem;color:#fff;}
+.cta p{margin:0;color:#b6bedb;max-width:32rem;font-size:.95rem;}
+.cta .btn-primary{white-space:nowrap;}
+
+/* footer */
+.site-footer{background:#12162a;color:#9aa3c4;padding:3rem 0 1.6rem;margin-top:4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem;}
+.site-footer a:hover,.site-footer a:focus{color:var(--gold-soft);}
+.footer-about p{font-size:.88rem;line-height:1.8;margin:.6rem 0 0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7c85a6;
+}
+
+/* toast & modal & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1c2138;color:#fff;border:1px solid rgba(232,176,75,.5);
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:120;box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,17,32,.72);display:none;place-items:center;
+  z-index:110;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;width:min(100%,30rem);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:.35rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.62rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;margin-bottom:1rem;background:#f9fafd;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--star);background:#fff;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--navy);color:var(--gold-soft);border:1px solid rgba(232,176,75,.5);
+  display:grid;place-items:center;cursor:pointer;font-size:1rem;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(-4px);}
+#toTop:hover{background:var(--gold);color:#1c2138;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3.8rem;gap:1.8rem;}
+  .hero-visual{order:-1;}
+  .grid-3,.film-grid,.review-grid{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:3.1rem 0;}
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#1b2040;
+    border-bottom:1px solid rgba(232,176,75,.25);display:none;margin:0;}
+  nav.main-nav.open{display:block;}
+  .nav-list{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem;}
+  .nav-list a{padding:.7rem .8rem;}
+  .grid-3,.film-grid,.review-grid,.space-list,.guide-grid{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .hero-stats strong{font-size:1.2rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .cta{padding:1.9rem 1.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .logo{font-size:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日本星辰影院 首页">
+      <span class="mark" aria-hidden="true">✦</span>
+      <strong>日本<span>星辰</span>影院</strong>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#why">影院特色</a></li>
+        <li><a href="#spaces">影厅空间</a></li>
+        <li><a href="#films">精选影单</a></li>
+        <li><a href="#flow">观影流程</a></li>
+        <li><a href="#voices">观后感</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">✦ 品牌介绍 · 2026 冬季更新</span>
+        <h1>日本星辰影院：把每一次<em>观影</em>，做成一场星辰旅程</h1>
+        <p class="lead">日本星辰影院以「沉浸式观影」为核心，打造私密、安静而富有仪式感的影音空间。从片源筛选、声学设计到座椅与灯光，每个细节都为让人真正走进故事而存在。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览精选影单</a>
+          <a class="btn btn-ghost" href="#spaces">查看影厅空间</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 间</strong>主题影厅</div>
+          <div><strong>4K HDR</strong>定制片源</div>
+          <div><strong>7.1.4</strong>沉浸声场</div>
+          <div><strong>9.2 分</strong>观众综合评分</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="日本星辰影院暗场影厅内的星空灯光与银幕观影氛围" loading="eager" width="1200" height="900">
+        <div class="hero-badge">✦ 私人影院 · 沉浸式影音体验</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WHY XINGCHEN</span>
+        <h2>为什么选择日本星辰影院</h2>
+        <p>影院不是把画面放大那么简单。日本星辰影院把空间、声学与片单当作一个整体来做，让观影回到最纯粹的专注状态。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>黑箱式声学空间</h3>
+          <p>墙体与顶面做吸音扩散处理，混响时间控制在影院标准区间，对话清晰、低频扎实，不再被回声和噪音打断情绪。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>逐场校色的放映标准</h3>
+          <p>每块银幕在启用前完成亮度、色温与伽马校准，暗部层次不丢细节，高光不过曝，还原导演希望观众看到的那一版画面。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">♫</div>
+          <h3>沉浸声场配置</h3>
+          <p>日本星辰影院采用多声道与顶部环绕布局，声音会随画面在头顶与身后移动，雨声、脚步与音乐都拥有明确的空间位置。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☾</div>
+          <h3>可调的灯光节奏</h3>
+          <p>开场前缓慢压暗的星空顶、散场时渐亮的过道灯，用光线把观众带入与带出故事，细节虽小，体验差别很大。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>人工策展的影单</h3>
+          <p>每周由选片小组更新片单，兼顾新近上映与经典修复，按情绪、时长与画幅分类，挑片不再靠运气。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>不被打扰的私密感</h3>
+          <p>独立出入口与专属服务动线，影厅内不设穿行动线，观众可以安静看完整场，中途也可自助暂停与点单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="spaces" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SPACES</span>
+        <h2>六间主题影厅，各有各的光影气质</h2>
+        <p>从两人小厅到十二人客厅式空间，日本星辰影院的每间影厅都有独立主题与设备方案，可按人数与场景自由选择。</p>
+      </div>
+      <div class="space-list">
+        <article class="space-card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院双人星空厅的柔软沙发与银幕座椅布局" loading="lazy" width="1000" height="563">
+          <div class="space-body">
+            <div class="tags"><span class="tag">双人</span><span class="tag">星空顶</span><span class="tag">私密</span></div>
+            <h3>星尘双人厅</h3>
+            <p>日本星辰影院人气最高的两人空间，双人沙发可平躺，顶部星空灯随片头渐亮，适合约会与纪念日一次安静的电影之夜。</p>
+            <div class="space-meta"><span>容纳 <b>2 人</b></span><span>银幕 <b>135 英寸</b></span><span>声场 <b>5.1.2</b></span></div>
+          </div>
+        </article>
+        <article class="space-card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院客厅式家庭影厅的三人沙发与暖色氛围灯" loading="lazy" width="1000" height="563">
+          <div class="space-body">
+            <div class="tags"><span class="tag">家庭</span><span class="tag">客厅式</span><span class="tag">可暂停</span></div>
+            <h3>暖光客厅厅</h3>
+            <p>三人宽沙发加侧边茶位，灯光偏暖，适合家庭周末一起看一部轻松片。片中可以暂停、续播，孩子起身走动也方便。</p>
+            <div class="space-meta"><span>容纳 <b>4 人</b></span><span>银幕 <b>150 英寸</b></span><span>声场 <b>5.1.2</b></span></div>
+          </div>
+        </article>
+        <article class="space-card">
+          <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院影迷厅的暗色影院座椅与专业监视屏" loading="lazy" width="1000" height="563">
+          <div class="space-body">
+            <div class="tags"><span class="tag">影迷</span><span class="tag">胶片感</span><span class="tag">深度讨论</span></div>
+            <h3>深幕影迷厅</h3>
+            <p>为重度影迷准备的空间，暗部表现与宽容度经过单独校准，散场后还可留场十分钟聊片，把观后感说完再走。</p>
+            <div class="space-meta"><span>容纳 <b>6 人</b></span><span>画幅 <b>可切换</b></span><span>声场 <b>7.1.4</b></span></div>
+          </div>
+        </article>
+        <article class="space-card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院聚会厅的弧形座席与派对灯光" loading="lazy" width="1000" height="563">
+          <div class="space-body">
+            <div class="tags"><span class="tag">聚会</span><span class="tag">弧形座席</span><span class="tag">派对模式</span></div>
+            <h3>星环聚会厅</h3>
+            <p>弧形座席面向银幕，支持派对灯光与纪念片头定制。日本星辰影院可为生日、团队观影与小型放映会切换灯光与播放列表。</p>
+            <div class="space-meta"><span>容纳 <b>12 人</b></span><span>银幕 <b>180 英寸</b></span><span>声场 <b>7.1.4</b></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="dark">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CURATED LIST</span>
+        <h2>本周精选影单 · 可筛选可搜索</h2>
+        <p>日本星辰影院的片单每周更新，按类型与时长标记。使用下方标签筛选或直接搜索片名，看看哪一部适合今晚。</p>
+      </div>
+      <div class="filters" role="group" aria-label="影单筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="剧情">剧情</button>
+        <button class="filter-btn" data-filter="动画">动画</button>
+        <button class="filter-btn" data-filter="科幻">科幻</button>
+        <button class="filter-btn" data-filter="纪录">纪录</button>
+        <div class="search-box">
+          <label class="skip" for="filmSearch">搜索片名或关键词</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名，如：星" autocomplete="off">
+        </div>
+      </div>
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-cat="剧情" data-title="夜行灯下的信">
+          <span class="cat">剧情 · 128 分钟</span>
+          <h3>夜行灯下的信</h3>
+          <p>一部关于等待与重逢的温和长片，节奏舒缓，适合在双人厅里慢慢看完，画质性细腻。</p>
+          <div class="film-foot"><span>★★★★★ 9.4</span><button class="like-btn" type="button" data-likes="86">♡ 86</button></div>
+        </article>
+        <article class="film" data-cat="动画" data-title="云上星轨">
+          <span class="cat">动画 · 106 分钟</span>
+          <h3>云上星轨</h3>
+          <p>色彩明亮的原创动画，配乐层次丰富，适合家庭观影，孩子也能沉浸其中不喧哗。</p>
+          <div class="film-foot"><span>★★★★★ 9.1</span><button class="like-btn" type="button" data-likes="74">♡ 74</button></div>
+        </article>
+        <article class="film" data-cat="科幻" data-title="静默轨道">
+          <span class="cat">科幻 · 142 分钟</span>
+          <h3>静默轨道</h3>
+          <p>低频与全景声表现极为出色的一部，日本星辰影院建议在深幕影迷厅观看，暗部细节清晰。</p>
+          <div class="film-foot"><span>★★★★★ 9.6</span><button class="like-btn" type="button" data-likes="132">♡ 132</button></div>
+        </article>
+        <article class="film" data-cat="纪录" data-title="造声的人">
+          <span class="cat">纪录 · 94 分钟</span>
+          <h3>造声的人</h3>
+          <p>记录声音设计师的工作现场，看完会对影院声场多一层理解，也很适合带朋友一起聊。</p>
+          <div class="film-foot"><span>★★★★☆ 8.8</span><button class="like-btn" type="button" data-likes="58">♡ 58</button></div>
+        </article>
+        <article class="film" data-cat="剧情" data-title="夏季末班车">
+          <span class="cat">剧情 · 117 分钟</span>
+          <h3>夏季末班车</h3>
+          <p>暖色调的夏日故事，画面通透，日本星辰影院在暖光客厅厅播放时色彩更贴近原作。</p>
+          <div class="film-foot"><span>★★★★☆ 8.9</span><button class="like-btn" type="button" data-likes="67">♡ 67</button></div>
+        </article>
+        <article class="film" data-cat="科幻" data-title="星尘回收站">
+          <span class="cat">科幻 · 134 分钟</span>
+          <h3>星尘回收站</h3>
+          <p>视觉设定完整、世界观扎实，适合影迷厅的宽画幅观影，片尾彩蛋记得留到最后一分钟。</p>
+          <div class="film-foot"><span>★★★★☆ 9.0</span><button class="like-btn" type="button" data-likes="96">♡ 96</button></div>
+        </article>
+        <article class="film" data-cat="动画" data-title="雨夜电影院">
+          <span class="cat">动画 · 88 分钟</span>
+          <h3>雨夜电影院</h3>
+          <p>短小轻盈，雨声与配乐构成整片氛围，适合工作日下班后放空一晚，也适合第一次来体验。</p>
+          <div class="film-foot"><span>★★★★☆ 8.7</span><button class="like-btn" type="button" data-likes="49">♡ 49</button></div>
+        </article>
+        <article class="film" data-cat="纪录" data-title="银幕背后的手">
+          <span class="cat">纪录 · 102 分钟</span>
+          <h3>银幕背后的手</h3>
+          <p>讲述放映与调色人员的日常，呼应日本星辰影院对放映标准的要求，看完再看片会有新感受。</p>
+          <div class="film-foot"><span>★★★★☆ 8.6</span><button class="like-btn" type="button" data-likes="54">♡ 54</button></div>
+        </article>
+        <article class="film" data-cat="剧情" data-title="长街的光">
+          <span class="cat">剧情 · 121 分钟</span>
+          <h3>长街的光</h3>
+          <p>表演克制、留白充足，适合不赶时间的一晚。建议提前十分钟入场，完整看完片头字幕。</p>
+          <div class="film-foot"><span>★★★★★ 9.2</span><button class="like-btn" type="button" data-likes="79">♡ 79</button></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" style="display:none;">没有找到匹配的影片，换个关键词试试，或查看「全部」片单。</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">HOW IT WORKS</span>
+        <h2>四步完成一次日本星辰影院观影</h2>
+        <p>从选厅到散场，流程简单清晰，把时间留给电影本身。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <h3>选厅与选片</h3>
+          <p>按人数与场景挑影厅，从本周影单里选片，也可带上自己的合规片源，工作人员协助确认画幅与音轨。</p>
+        </article>
+        <article class="step">
+          <h3>预定时段</h3>
+          <p>选定日期与场次，预留一档缓冲时间。日本星辰影院会在开场前完成设备自检与座椅整理。</p>
+        </article>
+        <article class="step">
+          <h3>到场与入座</h3>
+          <p>到店后由专属通道引导入厅，灯光缓慢压暗，声场完成校准，观众只需坐下享受。</p>
+        </article>
+        <article class="step">
+          <h3>散场与留影</h3>
+          <p>片尾字幕结束灯光渐亮，可在休息区留影与写下观影感受，方便下一次换一种风格。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">VOICES</span>
+        <h2>观众的观后感</h2>
+        <p>来自不同场次的真实反馈，关于声音、画面，也关于那些让人愿意再看一遍的瞬间。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <p>「第一次在双人厅看完一整部片，全程没人说话也没人穿过视线，星空顶亮起的时候真的有点感动。日本星辰影院把氛围做得很克制。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林小姐 · 双人厅</div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <p>「带父母来看家庭片，座椅舒服、音量适中，最难得的是可以中途暂停，老人不用撑得很累。看完他们说声音很清楚，这是最好的评价。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周先生 · 客厅厅</div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="四星半">★★★★☆</span>
+          <p>「作为影迷，最看重暗部细节。当晚在影迷厅看的科幻片，星云和金属反光都保住了层次，低频也不浑，确实做得很扎实。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span>陈同学 · 影迷厅</div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <p>「朋友生日订了聚会厅，灯光模式切换很顺，片单还能加一段祝福短片。十二个人都坐得舒服，不用挤在一起看。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">许</span>许女士 · 聚会厅</div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="四星半">★★★★☆</span>
+          <p>「纪录片的声音设计能听出空间感，雨声落在纸上的细节都在。散场后还留了十分钟聊片，把想法说完再回家，这个安排很好。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">何</span>何先生 · 影迷厅</div>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="五星">★★★★★</span>
+          <p>「第一次体验私人影院，本来担心调设备麻烦，结果工作人员都提前弄好了，坐下就开始。日本星辰影院的流程比想象中省心很多。」</p>
+          <div class="who"><span class="avatar" aria-hidden="true">苏</span>苏小姐 · 双人厅</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GUIDE</span>
+        <h2>观影指南与深度解析</h2>
+        <p>关于片源、声场、座席与时间安排的实用内容，帮助你更从容地安排一次日本星辰影院观影。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院放映设备与片源校准的现场特写" loading="lazy" width="1000" height="563">
+          <div class="article-inner">
+            <span class="date">2026-11-28 · 片源解析</span>
+            <h3>为什么片源比设备更重要</h3>
+            <p>同样一台放映机，不同片源的暗部层次与色彩表现可以差出很多。日本星辰影院在入库前会核对分辨率、码率与音轨，再决定放在哪一厅播放。选片时看片源说明，比只看评分更实用。</p>
+            <div class="article-actions">
+              <button class="mini-btn" data-copy>复制链接</button>
+              <button class="mini-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院声场布局示意与环绕音箱安装位置" loading="lazy" width="1000" height="563">
+          <div class="article-inner">
+            <span class="date">2026-11-19 · 声场解析</span>
+            <h3>全景声不是音箱越多越好</h3>
+            <p>声场的重点在位置与延迟校准，而不是一味增加音箱数量。日本星辰影院按影厅尺寸调整顶部声道角度，让声音从画面里长出来，避免「头顶一片吵、脚下没空间」的情况。</p>
+            <div class="article-actions">
+              <button class="mini-btn" data-copy>复制链接</button>
+              <button class="mini-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院观影座席与视线高度安排的实拍" loading="lazy" width="1000" height="563">
+          <div class="article-inner">
+            <span class="date">2026-11-06 · 座席建议</span>
+            <h3>什么位置最适合看宽画幅</h3>
+            <p>宽画幅影片建议坐在银幕中线附近、略偏后的位置，视线覆盖银幕两端而不费劲。带家人观看时，让身高较矮的观众靠中线入座，视野更完整。日本星辰影院入座前可请工作人员协助调整。</p>
+            <div class="article-actions">
+              <button class="mini-btn" data-copy>复制链接</button>
+              <button class="mini-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1000&q=70" alt="日本星辰影院夜间场次入口与暖色导览灯" loading="lazy" width="1000" height="563">
+          <div class="article-inner">
+            <span class="date">2026-10-22 · 时间安排</span>
+            <h3>工作日夜晚的三种观影节奏</h3>
+            <p>两小时以内的片子适合工作日晚场，看完刚好收尾；长片建议放在周末下午，留出中场休息与讨论时间。日本星辰影院为晚场准备了较短的暖场流程，迟到入场也尽量不打断已开始的画面。</p>
+            <div class="article-actions">
+              <button class="mini-btn" data-copy>复制链接</button>
+              <button class="mini-btn" data-save>收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于日本星辰影院的常见问题</h2>
+        <p>点击问题即可展开答案，预约前不妨先看一眼。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>日本星辰影院适合哪些人群？</summary>
+          <div class="ans">适合情侣的私密观影、家庭的周末时光、影迷的深度观影会，也适合朋友聚会和生日主题放映。不同影厅对应不同人数与氛围，可按场景挑选。</div>
+        </details>
+        <details class="faq">
+          <summary>如何预约日本星辰影院的影厅？</summary>
+          <div class="ans">可通过页面下方预约入口提交人数、时段与影厅偏好，工作人员确认片单与设备需求后回电核对。周末与节假日建议提前两到三天安排。</div>
+        </details>
+        <details class="faq">
+          <summary>影音设备支持哪些格式？</summary>
+          <div class="ans">支持 4K 与 1080P 主流片源、HDR 片源、5.1 与全景声解码，画幅与字幕均可按影片要求切换。自带片源可提前说明，便于确认播放方案。</div>
+        </details>
+        <details class="faq">
+          <summary>可以中途暂停或点单吗？</summary>
+          <div class="ans">可以。家庭厅与聚会厅默认支持自助暂停与续播，影厅内设有服务呼叫，点单与补给不会穿过银幕视线区域，尽量不打断观影。</div>
+        </details>
+        <details class="faq">
+          <summary>带孩子观影需要注意什么？</summary>
+          <div class="ans">建议选择暖光客厅厅，音量会做适度下调，并预留座椅间通行空间。日本星辰影院会提前确认影片时长与适龄提示，方便家长判断节奏。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>挑一个晚上，来日本星辰影院看一场电影</h2>
+          <p>告诉我们人数与偏好，剩下的灯光、声场和片单，交给我们来安排。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal" type="button">提交预约意向</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="mark" aria-hidden="true">✦</span>
+          <strong>日本<span>星辰</span>影院</strong>
+        </a>
+        <p>日本星辰影院专注沉浸式观影，用声学空间、校色放映与人工策展的影单，把观影变回一件值得认真对待的小事。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#why">影院特色</a></li>
+          <li><a href="#spaces">影厅空间</a></li>
+          <li><a href="#films">精选影单</a></li>
+          <li><a href="#flow">观影流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#voices">观众观后感</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>预约咨询：在线填写意向</li>
+          <li>服务时间：每日 11:00 – 23:00</li>
+          <li>内容反馈：欢迎留言指正</li>
+          <li>影视内容：日本星辰影院团队</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本星辰影院 · 沉浸式观影与私人影院空间</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提交日本星辰影院预约意向</h3>
+    <p>填写人数与时间段，我们会尽快与你确认影厅与片单。此表单仅作前端示意。</p>
+    <label for="mName">称呼</label>
+    <input id="mName" type="text" placeholder="如：陈先生">
+    <label for="mPeople">人数与偏好的影厅</label>
+    <input id="mPeople" type="text" placeholder="如：2 人，双人星空厅">
+    <label for="mNote">想看的影片或时段</label>
+    <textarea id="mNote" rows="3" placeholder="如：周六晚场，想看的片名"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal" type="button" style="color:#3b425e;border-color:#dfe4f5">取消</button>
+      <button class="btn btn-primary" id="submitModal" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 影单筛选与搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('filmSearch');
+  var films = document.querySelectorAll('#filmGrid .film');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    films.forEach(function(film){
+      var cat = film.getAttribute('data-cat');
+      var title = film.getAttribute('data-title').toLowerCase();
+      var okCat = (currentFilter === 'all' || cat === currentFilter);
+      var okKey = (keyword === '' || title.indexOf(keyword) > -1);
+      var show = okCat && okKey;
+      film.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已为这部影片点赞' : '已取消点赞');
+    });
+  });
+
+  /* 复制链接与收藏 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#guide';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        showToast('已生成分享链接，可手动复制');
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏这篇观影指南' : '已取消收藏');
+    });
+  });
+
+  /* 预约弹窗 */
+  var mask = document.getElementById('modalMask');
+  function openModal(){
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('submitModal').addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    closeModal();
+    showToast(name ? ('已收到 ' + name + ' 的预约意向，我们会尽快联系') : '已收到预约意向，我们会尽快联系');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
